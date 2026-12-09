@@ -27,3 +27,6 @@ data/history.json
 run.lock
 x.zip
 build/
+
+# python build artifacts
+*.egg-info/

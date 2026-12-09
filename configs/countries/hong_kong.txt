@@ -1,6 +1,6 @@
 #profile-title: base64:RnJlZSBWUE4gwrcgQ09VTlRSWV9IT05HX0tPTkcg8J+agA==
-#profile-web-page: https://github.com/ewecrow78-gif/Free_VPN_Aggregator
-#support-url: https://t.me
+#profile-web-page: https://github.com/qubertuwu/Free_VPN_Aggregator
+#support-url: https://github.com/qubertuwu/Free_VPN_Aggregator/issues
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=854347202560000; expire=1795998631
 #

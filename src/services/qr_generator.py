@@ -23,7 +23,7 @@ def generate_qr_code(url: str, filename: str) -> None:
 
 def generate_all_qrs() -> None:
     logger.info("[QR] Generating QR codes for subscriptions...")
-    base_url = "https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/output/base64/"
+    base_url = "https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/output/base64/"
     
     subs = [
         ("recommended.txt", "recommended.png"),

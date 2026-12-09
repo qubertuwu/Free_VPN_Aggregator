@@ -50,8 +50,8 @@ def write_subscription_file(
 
     header = [
         f"#profile-title: base64:{base64.b64encode(display_title.encode('utf-8')).decode('utf-8')}",
-        "#profile-web-page: https://github.com/ewecrow78-gif/Free_VPN_Aggregator",
-        "#support-url: https://t.me",
+        "#profile-web-page: https://github.com/qubertuwu/Free_VPN_Aggregator",
+        "#support-url: https://github.com/qubertuwu/Free_VPN_Aggregator/issues",
         "#profile-update-interval: 1",
         f"#subscription-userinfo: upload=0; download=0; total=854347202560000; expire={expire_timestamp}",
         "#",

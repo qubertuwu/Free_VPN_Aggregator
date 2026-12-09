@@ -27,7 +27,7 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/ewecrow78-gif/Free_VPN_Aggregator"
+"Homepage" = "https://github.com/qubertuwu/Free_VPN_Aggregator"
 
 [tool.pytest.ini_options]
 minversion = "6.0"
