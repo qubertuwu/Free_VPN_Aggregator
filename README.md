@@ -1,28 +1,20 @@
 <div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Free VPN Aggregator">
+</div>
 
-<a href="https://github.com/ewecrow78-gif/Free_VPN_Aggregator">
-  <img src="https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/assets/banner.svg" alt="Free VPN Aggregator">
-</a>
-
-<br><br>
-
-# <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTljeGk4d3lzZnU3Mm1peDBienFpbmEyb3JmaDB5N21tMW9oczIwdyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/8p1WPEOeDWFCksfe18/giphy.gif" width="45"> Бесплатные VPN-конфигурации, работающие в РФ
-
-[![Stars](https://img.shields.io/github/stars/ewecrow78-gif/Free_VPN_Aggregator?style=flat)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/stargazers)
-<a href="https://github.com/ewecrow78-gif/Free_VPN_Aggregator"><img src="https://komarev.com/ghpvc/?username=ewecrow78-gif&label=Visitors&color=0e75b6&style=flat" alt="Visitor Count" /></a>
-[![Issues](https://img.shields.io/github/issues/ewecrow78-gif/Free_VPN_Aggregator?style=flat&color=0e75b6)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/issues)
-[![Last commit](https://custom-icon-badges.demolab.com/github/last-commit/ewecrow78-gif/Free_VPN_Aggregator?logo=history&logoColor=white&color=0e75b6&style=flat)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/commits/main)
-<a href="https://github.com/ewecrow78-gif/Free_VPN_Aggregator"><img src="https://badges.frapsoft.com/os/v2/open-source.png?v=103" alt="Open Source Love"></a>
-[![Auto-update](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/actions/workflows/update.yml/badge.svg)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/actions)
+<div align="center">
 
 **Автообновляемая коллекция VLESS, VMess, Trojan, Shadowsocks и Reality для пользователей из России**
 
-`VLESS` · `Trojan` · `Shadowsocks` · `VMess` · `Reality` · Xray-core
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776ab?style=for-the-badge&logo=python&logoColor=white&labelColor=0d0b1a)](#-локальный-запуск)
+[![License](https://img.shields.io/badge/License-MIT-8b5cf6?style=for-the-badge&labelColor=0d0b1a)](LICENSE)
+[![Protocols](https://img.shields.io/badge/VLESS%20%C2%B7%20VMess%20%C2%B7%20Reality-6d28d9?style=for-the-badge&labelColor=0d0b1a)](#-как-это-работает)
+[![Stars](https://img.shields.io/github/stars/qubertuwu/Free_VPN_Aggregator?style=for-the-badge&logo=github&labelColor=0d0b1a)](https://github.com/qubertuwu/Free_VPN_Aggregator/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/qubertuwu/Free_VPN_Aggregator?style=for-the-badge&logo=git&labelColor=0d0b1a)](https://github.com/qubertuwu/Free_VPN_Aggregator/commits/main)
 
-[🌐 Репозиторий](https://github.com/ewecrow78-gif/Free_VPN_Aggregator) · [📦 Ветка output](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/tree/main/configs)
+[Подписки](#-подписки) · [Статус сети](#-статус-сети) · [Клиенты](#%EF%B8%8F-гайды-по-клиентам) · [Как это работает](#%EF%B8%8F-как-это-работает) · [Репозиторий](https://github.com/qubertuwu/Free_VPN_Aggregator)
 
 </div>
-
 ---
 
 ## 📑 Содержание
@@ -61,7 +53,7 @@
 2. отсеивает мёртвые DNS/TCP;
 3. гоняет **HTTP-тест через Xray** (latency, jitter, success rate, DPI/YouTube);
 4. обновляет **Stable Pool** (история успехов/провалов);
-5. публикует подписки в ветку [`output`](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/tree/main/configs).
+5. публикует подписки в ветку [`output`](https://github.com/qubertuwu/Free_VPN_Aggregator/tree/main/configs).
 
 > [!IMPORTANT]
 > **Добавляйте ссылку подписки в клиент, а не скачивайте файл вручную.**  
@@ -78,12 +70,12 @@
 
 | Ваша ситуация | Берите подписку | Зачем |
 | :--- | :--- | :--- |
-| 🥇 **Не знаю, что выбрать** | [recommended](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/recommended.txt) | Стабильность + score + DPI |
-| 📱 **Телефон** | [top_150_mobile](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_150_mobile.txt) | Лёгкий список |
-| 🚀 **Минимальный пинг** | [top_fast](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_fast.txt) | Топ по latency |
-| ⚪ **Белые списки у оператора** | [ru_mobile_whitelist](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt) | Whitelist bypass |
-| 🔒 **SNI/CIDR** | [sni_cidr_bypass](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt) | TLS + SNI |
-| 💎 **Максимум качества** | [whitelist_premium](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/whitelist_premium.txt) | Жёсткий отбор |
+| 🥇 **Не знаю, что выбрать** | [recommended](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/recommended.txt) | Стабильность + score + DPI |
+| 📱 **Телефон** | [top_150_mobile](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_150_mobile.txt) | Лёгкий список |
+| 🚀 **Минимальный пинг** | [top_fast](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_fast.txt) | Топ по latency |
+| ⚪ **Белые списки у оператора** | [ru_mobile_whitelist](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt) | Whitelist bypass |
+| 🔒 **SNI/CIDR** | [sni_cidr_bypass](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt) | TLS + SNI |
+| 💎 **Максимум качества** | [whitelist_premium](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/whitelist_premium.txt) | Жёсткий отбор |
 
 **Клиенты на старт**
 
@@ -137,12 +129,12 @@
 ### 2. Топ 50 быстрых
 ### 🚀 ТОП 50 БЫСТРЫХ ⚫ (4)
 
-### [base64/top_50_fast.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt)
+### [base64/top_50_fast.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-top_50_fast](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/top_50_fast.png)
+![qr-top_50_fast](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/top_50_fast.png)
 
 </details>
 
@@ -152,24 +144,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/top_50_fast.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/top_50_fast.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/top_50_fast.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/top_50_fast.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/top_50_fast.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/top_50_fast.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/top_50_fast.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/top_50_fast.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/top_50_fast.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/top_50_fast.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/top_50_fast.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/top_50_fast.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/top_50_fast.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/top_50_fast.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/top_50_fast.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/top_50_fast.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/top_50_fast.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/top_50_fast.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/top_50_fast.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/top_50_fast.png) |
 
 </details>
 
@@ -179,12 +171,12 @@
 ### 3. Топ 30 быстрых
 ### 🚀 ТОП 30 БЫСТРЫХ ⚫ (4)
 
-### [base64/top_30_fast.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt)
+### [base64/top_30_fast.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-top_30_fast](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/top_30_fast.png)
+![qr-top_30_fast](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/top_30_fast.png)
 
 </details>
 
@@ -194,24 +186,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/top_30_fast.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/top_30_fast.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/top_30_fast.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/top_30_fast.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/top_30_fast.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/top_30_fast.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/top_30_fast.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/top_30_fast.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/top_30_fast.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/top_30_fast.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/top_30_fast.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/top_30_fast.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/top_30_fast.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/top_30_fast.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/top_30_fast.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/top_30_fast.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_30_fast.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/top_30_fast.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/top_30_fast.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/top_30_fast.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/top_30_fast.png) |
 
 </details>
 
@@ -221,12 +213,12 @@
 ### 4. Все конфиги (без лимитов на количество)
 ### 📚 ВСЕ КОНФИГИ (Без лимитов) ⚫ (4)
 
-### [base64/all_configs.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_configs.txt)
+### [base64/all_configs.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_configs.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-all_configs](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/all_configs.png)
+![qr-all_configs](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/all_configs.png)
 
 </details>
 
@@ -236,24 +228,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_configs.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/all_configs.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_configs.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/all_configs.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_configs.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/all_configs.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_configs.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/all_configs.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/all_configs.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/all_configs.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/all_configs.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/all_configs.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/all_configs.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/all_configs.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/all_configs.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/all_configs.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_configs.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/all_configs.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/all_configs.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/all_configs.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/all_configs.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_configs.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/all_configs.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/all_configs.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/all_configs.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/all_configs.png) |
 
 </details>
 
@@ -263,12 +255,12 @@
 ### 5. Белые списки (не должно превышать 100)
 ### ⚪ БЕЛЫЕ СПИСКИ (До 100) ⚪ (0)
 
-### [base64/wl_100.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_100.txt)
+### [base64/wl_100.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_100.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-wl_100](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/wl_100.png)
+![qr-wl_100](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/wl_100.png)
 
 </details>
 
@@ -278,24 +270,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_100.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/wl_100.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_100.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/wl_100.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_100.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/wl_100.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_100.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/wl_100.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_100.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/wl_100.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_100.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/wl_100.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_100.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/wl_100.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_100.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/wl_100.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_100.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_100.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/wl_100.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/wl_100.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/wl_100.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_100.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_100.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/wl_100.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/wl_100.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/wl_100.png) |
 
 </details>
 
@@ -305,12 +297,12 @@
 ### 6. Топ 50 белых списков
 ### ⚪ ТОП 50 БЕЛЫХ СПИСКОВ ⚪ (0)
 
-### [base64/wl_50.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_50.txt)
+### [base64/wl_50.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_50.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-wl_50](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/wl_50.png)
+![qr-wl_50](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/wl_50.png)
 
 </details>
 
@@ -320,24 +312,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_50.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/wl_50.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_50.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/wl_50.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_50.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/wl_50.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_50.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/wl_50.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_50.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/wl_50.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_50.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/wl_50.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_50.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/wl_50.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_50.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/wl_50.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_50.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_50.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/wl_50.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/wl_50.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/wl_50.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_50.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_50.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/wl_50.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/wl_50.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/wl_50.png) |
 
 </details>
 
@@ -347,12 +339,12 @@
 ### 7. Топ 30 белых списков
 ### ⚪ ТОП 30 БЕЛЫХ СПИСКОВ ⚪ (0)
 
-### [base64/wl_30.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_30.txt)
+### [base64/wl_30.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_30.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-wl_30](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/wl_30.png)
+![qr-wl_30](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/wl_30.png)
 
 </details>
 
@@ -362,24 +354,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_30.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/wl_30.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_30.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/wl_30.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_30.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/wl_30.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_30.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/wl_30.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_30.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/wl_30.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_30.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/wl_30.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_30.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/wl_30.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_30.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/wl_30.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_30.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/wl_30.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/wl_30.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/wl_30.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/wl_30.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_30.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/wl_30.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/wl_30.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/wl_30.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/wl_30.png) |
 
 </details>
 
@@ -389,12 +381,12 @@
 ### 8. Все вместе (50 обычных конфигов, 50 белых списков)
 ### 🔄 ВСЕ ВМЕСТЕ (50/50) ☯️ (4)
 
-### [base64/mixed_100.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt)
+### [base64/mixed_100.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-mixed_100](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/mixed_100.png)
+![qr-mixed_100](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/mixed_100.png)
 
 </details>
 
@@ -404,24 +396,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/mixed_100.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/mixed_100.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/mixed_100.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/mixed_100.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/mixed_100.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/mixed_100.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/mixed_100.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/mixed_100.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/mixed_100.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/mixed_100.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/mixed_100.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/mixed_100.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/mixed_100.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/mixed_100.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/mixed_100.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/mixed_100.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/mixed_100.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/mixed_100.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/mixed_100.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/mixed_100.png) |
 
 </details>
 
@@ -431,12 +423,12 @@
 ### 9. Все конфиги белых списков без лимитов на количество
 ### ⚪ ВСЕ БЕЛЫЕ СПИСКИ (Без лимитов) ⚪ (0)
 
-### [base64/all_wl.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_wl.txt)
+### [base64/all_wl.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_wl.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-all_wl](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/all_wl.png)
+![qr-all_wl](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/all_wl.png)
 
 </details>
 
@@ -446,24 +438,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_wl.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/all_wl.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_wl.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/all_wl.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_wl.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/all_wl.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_wl.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/all_wl.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/all_wl.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/all_wl.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/all_wl.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/whitelists/all_wl.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/all_wl.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/all_wl.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/all_wl.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/whitelists/all_wl.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/all_wl.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/whitelists/all_wl.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/all_wl.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/all_wl.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/all_wl.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/all_wl.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/whitelists/all_wl.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/all_wl.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/all_wl.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/all_wl.png) |
 
 </details>
 
@@ -473,12 +465,12 @@
 ### 10. Топ самых быстрых конфигов (без разницы простые или белые списки)
 ### ⚡ ТОП САМЫХ БЫСТРЫХ (Любые) ⚡ (4)
 
-### [base64/fastest_all_100.txt](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt)
+### [base64/fastest_all_100.txt](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt)
 
 <details>
 <summary>QR-код</summary>
 
-![qr-fastest_all_100](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/fastest_all_100.png)
+![qr-fastest_all_100](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/fastest_all_100.png)
 
 </details>
 
@@ -488,24 +480,24 @@
 <summary>🪞 Зеркала и другие форматы</summary>
 
 **Base64 (рекомендуется):**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/fastest_all_100.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/fastest_all_100.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/fastest_all_100.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/fastest_all_100.txt`
 
 **Raw TXT:**
-- **GitHub RAW:** `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/fastest_all_100.txt`
-- **jsDelivr:** `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/fastest_all_100.txt`
-- **GitHack:** `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/fastest_all_100.txt`
-- **Fastly:** `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/fastest_all_100.txt`
+- **GitHub RAW:** `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/fastest_all_100.txt`
+- **jsDelivr:** `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/fastest_all_100.txt`
+- **GitHack:** `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/fastest_all_100.txt`
+- **Fastly:** `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/fastest_all_100.txt`
 
 | Формат | Ссылка |
 | :--- | :--- |
-| Base64 | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt) |
-| Raw | [open](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/fastest_all_100.txt) |
-| Clash | [yaml](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/fastest_all_100.yaml) |
-| Sing-Box | [json](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/fastest_all_100.json) |
-| QR | [png](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/fastest_all_100.png) |
+| Base64 | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/fastest_all_100.txt) |
+| Raw | [open](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/fastest_all_100.txt) |
+| Clash | [yaml](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/fastest_all_100.yaml) |
+| Sing-Box | [json](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/fastest_all_100.json) |
+| QR | [png](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/fastest_all_100.png) |
 
 </details>
 
@@ -519,25 +511,25 @@
 <details>
 <summary><b>📋 Раскрыть все Base64 URL (копировать в клиент)</b></summary>
 
-> Рекомендуемые: **[top_50_fast](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt)**, **[wl_100](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/wl_100.txt)**, **[mixed_100](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt)**.
+> Рекомендуемые: **[top_50_fast](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_50_fast.txt)**, **[wl_100](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/wl_100.txt)**, **[mixed_100](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/mixed_100.txt)**.
 
 - [x] **Вечно актуальные (ветка output)**
 
-1) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/recommended.txt`
-2) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_fast.txt`
-3) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/alive.txt`
-4) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/mobile.txt`
-5) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_150_mobile.txt`
-6) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt`
-7) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/whitelist_all.txt`
-8) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/whitelist_small.txt`
-9) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/whitelist_premium.txt`
-10) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt`
-11) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/happ.txt`
-12) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/incy.txt`
-13) `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/allow_insecure.txt`
+1) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/recommended.txt`
+2) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_fast.txt`
+3) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/alive.txt`
+4) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/mobile.txt`
+5) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_150_mobile.txt`
+6) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt`
+7) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/whitelist_all.txt`
+8) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/whitelist_small.txt`
+9) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/whitelist_premium.txt`
+10) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt`
+11) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/happ.txt`
+12) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/incy.txt`
+13) `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/allow_insecure.txt`
 
-🔗 QR: `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/` (например `recommended.png`)
+🔗 QR: `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/` (например `recommended.png`)
 
 </details>
 
@@ -549,41 +541,41 @@
 
 | Зеркало | Правило | Пример (recommended) |
 | :--- | :--- | :--- |
-| **GitHub RAW** | основное | `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/recommended.txt` |
-| **jsDelivr** | CDN | `https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/recommended.txt` |
-| **Fastly jsDelivr** | CDN | `https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/recommended.txt` |
-| **GitHack** | live proxy | `https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/recommended.txt` |
+| **GitHub RAW** | основное | `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/recommended.txt` |
+| **jsDelivr** | CDN | `https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/recommended.txt` |
+| **Fastly jsDelivr** | CDN | `https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/recommended.txt` |
+| **GitHack** | live proxy | `https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/recommended.txt` |
 
 <details>
 <summary><b>Готовые зеркала recommended / top_fast / whitelist / sni</b></summary>
 
 #### recommended
 ```
-https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/recommended.txt
-https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/recommended.txt
-https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/recommended.txt
-https://fastly.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/recommended.txt
+https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/recommended.txt
+https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/recommended.txt
+https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/recommended.txt
+https://fastly.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/recommended.txt
 ```
 
 #### top_fast
 ```
-https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_fast.txt
-https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/top_fast.txt
-https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/top_fast.txt
+https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_fast.txt
+https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/top_fast.txt
+https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/top_fast.txt
 ```
 
 #### ru_mobile_whitelist
 ```
-https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt
-https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/ru_mobile_whitelist.txt
-https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt
+https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt
+https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/ru_mobile_whitelist.txt
+https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/ru_mobile_whitelist.txt
 ```
 
 #### sni_cidr_bypass
 ```
-https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt
-https://cdn.jsdelivr.net/gh/ewecrow78-gif/Free_VPN_Aggregator@output/base64/sni_cidr_bypass.txt
-https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt
+https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt
+https://cdn.jsdelivr.net/gh/qubertuwu/Free_VPN_Aggregator@output/base64/sni_cidr_bypass.txt
+https://raw.githack.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/sni_cidr_bypass.txt
 ```
 
 </details>
@@ -629,7 +621,7 @@ https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/sn
 
 ### Happ
 1. **＋ → Import from URL/Clipboard**.
-2. URL: `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/happ.txt` или `recommended.txt`.
+2. URL: `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/happ.txt` или `recommended.txt`.
 3. Обновите → лучший пинг → Connect.
 
 ### Hiddify
@@ -680,7 +672,7 @@ https://raw.githack.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/sn
 <summary><b>📺 Android TV — v2rayNG + QR</b></summary>
 
 1. v2rayNG (TV/APK).
-2. Импорт QR из `https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/qr/`.
+2. Импорт QR из `https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/qr/`.
 3. Проверка задержки → Connect.
 
 </details>
@@ -729,7 +721,7 @@ urls.txt · tg_channels.txt
 ## 🔧 Локальный запуск
 
 ```bash
-git clone https://github.com/ewecrow78-gif/Free_VPN_Aggregator.git
+git clone https://github.com/qubertuwu/Free_VPN_Aggregator.git
 cd Free_VPN_Aggregator
 python -m pip install -r requirements.txt
 python main.py
@@ -827,8 +819,8 @@ python main.py
 
 | Страна | Кол-во | Флаг | Подписки |
 | :--- | :---: | :---: | :--- |
-| France | 3 | 🇫🇷 | [Base64](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/country_france.txt) \| [Raw](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/countries/france.txt) \| [Clash](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/country_france.yaml) \| [Sing-Box](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/country_france.json) |
-| Thailand | 1 | 🏳️ | [Base64](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/base64/country_thailand.txt) \| [Raw](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/countries/thailand.txt) \| [Clash](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/clash/country_thailand.yaml) \| [Sing-Box](https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/configs/sing-box/country_thailand.json) |
+| France | 3 | 🇫🇷 | [Base64](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/country_france.txt) \| [Raw](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/countries/france.txt) \| [Clash](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/country_france.yaml) \| [Sing-Box](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/country_france.json) |
+| Thailand | 1 | 🏳️ | [Base64](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/base64/country_thailand.txt) \| [Raw](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/countries/thailand.txt) \| [Clash](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/clash/country_thailand.yaml) \| [Sing-Box](https://raw.githubusercontent.com/qubertuwu/Free_VPN_Aggregator/main/configs/sing-box/country_thailand.json) |
 
 </details>
 

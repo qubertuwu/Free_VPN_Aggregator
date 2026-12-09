@@ -22,3 +22,8 @@ GeoLite2-Country.mmdb
 !configs/stats.json
 whitelist.pdf
 data/history.json
+
+# runtime / artifacts
+run.lock
+x.zip
+build/

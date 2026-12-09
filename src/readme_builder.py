@@ -3,7 +3,7 @@ import json
 from src.config import STATS_FILE, README_FILE
 from src.utils import logger
 
-REPO = "ewecrow78-gif/Free_VPN_Aggregator"
+REPO = "qubertuwu/Free_VPN_Aggregator"
 RAW_GH = "https://raw.githubusercontent.com/" + REPO + "/main/configs"
 JSDELIVR = "https://cdn.jsdelivr.net/gh/" + REPO + "@output"
 GITHACK = "https://raw.githack.com/" + REPO + "/main/configs"
@@ -89,30 +89,22 @@ def sub_card(
 
 
 README_TEMPLATE = """<div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Free VPN Aggregator">
+</div>
 
-<a href="https://github.com/ewecrow78-gif/Free_VPN_Aggregator">
-  <img src="https://raw.githubusercontent.com/ewecrow78-gif/Free_VPN_Aggregator/main/assets/banner.svg" alt="Free VPN Aggregator">
-</a>
-
-<br><br>
-
-# <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTljeGk4d3lzZnU3Mm1peDBienFpbmEyb3JmaDB5N21tMW9oczIwdyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/8p1WPEOeDWFCksfe18/giphy.gif" width="45"> Бесплатные VPN-конфигурации, работающие в РФ
-
-[![Stars](https://img.shields.io/github/stars/ewecrow78-gif/Free_VPN_Aggregator?style=flat)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/stargazers)
-<a href="https://github.com/ewecrow78-gif/Free_VPN_Aggregator"><img src="https://komarev.com/ghpvc/?username=ewecrow78-gif&label=Visitors&color=0e75b6&style=flat" alt="Visitor Count" /></a>
-[![Issues](https://img.shields.io/github/issues/ewecrow78-gif/Free_VPN_Aggregator?style=flat&color=0e75b6)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/issues)
-[![Last commit](https://custom-icon-badges.demolab.com/github/last-commit/ewecrow78-gif/Free_VPN_Aggregator?logo=history&logoColor=white&color=0e75b6&style=flat)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/commits/main)
-<a href="https://github.com/ewecrow78-gif/Free_VPN_Aggregator"><img src="https://badges.frapsoft.com/os/v2/open-source.png?v=103" alt="Open Source Love"></a>
-[![Auto-update](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/actions/workflows/update.yml/badge.svg)](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/actions)
+<div align="center">
 
 **Автообновляемая коллекция VLESS, VMess, Trojan, Shadowsocks и Reality для пользователей из России**
 
-`VLESS` · `Trojan` · `Shadowsocks` · `VMess` · `Reality` · Xray-core
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776ab?style=for-the-badge&logo=python&logoColor=white&labelColor=0d0b1a)](#-локальный-запуск)
+[![License](https://img.shields.io/badge/License-MIT-8b5cf6?style=for-the-badge&labelColor=0d0b1a)](LICENSE)
+[![Protocols](https://img.shields.io/badge/VLESS%20%C2%B7%20VMess%20%C2%B7%20Reality-6d28d9?style=for-the-badge&labelColor=0d0b1a)](#-как-это-работает)
+[![Stars](https://img.shields.io/github/stars/qubertuwu/Free_VPN_Aggregator?style=for-the-badge&logo=github&labelColor=0d0b1a)](https://github.com/qubertuwu/Free_VPN_Aggregator/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/qubertuwu/Free_VPN_Aggregator?style=for-the-badge&logo=git&labelColor=0d0b1a)](https://github.com/qubertuwu/Free_VPN_Aggregator/commits/main)
 
-[🌐 Репозиторий](https://github.com/ewecrow78-gif/Free_VPN_Aggregator) · [📦 Ветка output](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/tree/main/configs)
+[Подписки](#-подписки) · [Статус сети](#-статус-сети) · [Клиенты](#%EF%B8%8F-гайды-по-клиентам) · [Как это работает](#%EF%B8%8F-как-это-работает) · [Репозиторий](https://github.com/qubertuwu/Free_VPN_Aggregator)
 
 </div>
-
 ---
 
 ## 📑 Содержание
@@ -151,7 +143,7 @@ README_TEMPLATE = """<div align="center">
 2. отсеивает мёртвые DNS/TCP;
 3. гоняет **HTTP-тест через Xray** (latency, jitter, success rate, DPI/YouTube);
 4. обновляет **Stable Pool** (история успехов/провалов);
-5. публикует подписки в ветку [`output`](https://github.com/ewecrow78-gif/Free_VPN_Aggregator/tree/main/configs).
+5. публикует подписки в ветку [`output`](https://github.com/qubertuwu/Free_VPN_Aggregator/tree/main/configs).
 
 > [!IMPORTANT]
 > **Добавляйте ссылку подписки в клиент, а не скачивайте файл вручную.**  
@@ -468,7 +460,7 @@ urls.txt · tg_channels.txt
 ## 🔧 Локальный запуск
 
 ```bash
-git clone https://github.com/ewecrow78-gif/Free_VPN_Aggregator.git
+git clone https://github.com/qubertuwu/Free_VPN_Aggregator.git
 cd Free_VPN_Aggregator
 python -m pip install -r requirements.txt
 python main.py
